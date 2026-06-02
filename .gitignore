@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Disposable scratch
+.tmp/
+
+# Node / web (per-day apps)
+node_modules/
+.next/
+dist/
+build/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*

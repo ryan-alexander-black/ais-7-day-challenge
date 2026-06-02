@@ -1,0 +1,100 @@
+{
+  "$schema": "https://design-tokens.org/draft",
+  "name": "AISA — Ryan Alexander Black",
+  "version": "1.0.0",
+  "description": "Design tokens for the AISA brand. Single source of truth — CSS, Tailwind, and the brand guide all derive from this file.",
+  "brand": {
+    "wordmark": "Ryan Alexander Black",
+    "shortLockup": "Ryan Black",
+    "monogram": "RAB",
+    "tagline": "AI Solutions Architect",
+    "palette": "Signal Green"
+  },
+  "color": {
+    "green": {
+      "brand":   { "value": "#11D38B", "comment": "Core brand green (signal emerald). Fills, buttons, brand moments." },
+      "bright":  { "value": "#2EE6A6", "comment": "Glow / accent for DARK theme. AA on dark bg (~12:1)." },
+      "deep":    { "value": "#047857", "comment": "Accent TEXT / links on LIGHT theme. AA on white (5.5:1)." },
+      "electric":{ "value": "#00E58F", "comment": "ALTERNATE green — punchier/neon. Shown in preview for comparison; not active." }
+    },
+    "ink": {
+      "50":  { "value": "#F5F8F6" },
+      "100": { "value": "#E6EBE8" },
+      "200": { "value": "#CDD6D1" },
+      "300": { "value": "#9FB0A8", "comment": "Muted text on DARK." },
+      "400": { "value": "#5C6B64", "comment": "Muted text on LIGHT." },
+      "500": { "value": "#3A4742" },
+      "600": { "value": "#2A3530" },
+      "700": { "value": "#1E2723", "comment": "Border / elevated surface on DARK." },
+      "800": { "value": "#121917", "comment": "Surface on DARK." },
+      "900": { "value": "#0A0F0D", "comment": "Background on DARK / primary text on LIGHT." }
+    },
+    "white": { "value": "#FFFFFF" },
+    "semantic": {
+      "success": { "light": "#11D38B", "dark": "#2EE6A6" },
+      "warning": { "light": "#B45309", "dark": "#FBBF24", "comment": "Light uses darker amber for AA text; dark uses bright amber." },
+      "error":   { "light": "#DC2626", "dark": "#F87171", "comment": "Red is reserved for errors ONLY — never a brand colour." },
+      "info":    { "light": "#0F766E", "dark": "#2DD4BF", "comment": "Teal, deliberately not blue." }
+    }
+  },
+  "theme": {
+    "light": {
+      "bg":              "#FFFFFF",
+      "surface":         "#F5F8F6",
+      "elevated":        "#FFFFFF",
+      "border":          "#E6EBE8",
+      "text":            "#0A0F0D",
+      "text-muted":      "#5C6B64",
+      "accent":          "#047857",
+      "accent-solid":    "#11D38B",
+      "accent-contrast": "#0A0F0D"
+    },
+    "dark": {
+      "bg":              "#0A0F0D",
+      "surface":         "#121917",
+      "elevated":        "#1E2723",
+      "border":          "#1E2723",
+      "text":            "#E8F0EC",
+      "text-muted":      "#9FB0A8",
+      "accent":          "#2EE6A6",
+      "accent-solid":    "#11D38B",
+      "accent-contrast": "#0A0F0D"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "display": "'Sora', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+      "body":    "'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+      "mono":    "'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, monospace"
+    },
+    "googleFonts": "https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
+    "weight": { "regular": 400, "medium": 500, "semibold": 600, "bold": 700, "extrabold": 800 },
+    "scale": {
+      "xs":   { "size": "0.75rem",  "lineHeight": "1rem",     "px": 12 },
+      "sm":   { "size": "0.875rem", "lineHeight": "1.25rem",  "px": 14 },
+      "base": { "size": "1rem",     "lineHeight": "1.5rem",   "px": 16 },
+      "lg":   { "size": "1.125rem", "lineHeight": "1.75rem",  "px": 18 },
+      "xl":   { "size": "1.5rem",   "lineHeight": "2rem",     "px": 24 },
+      "2xl":  { "size": "2rem",     "lineHeight": "2.375rem", "px": 32 },
+      "3xl":  { "size": "3rem",     "lineHeight": "3.25rem",  "px": 48 },
+      "4xl":  { "size": "4rem",     "lineHeight": "4.25rem",  "px": 64 }
+    },
+    "tracking": { "tight": "-0.02em", "normal": "0", "wide": "0.04em" }
+  },
+  "radius": { "sm": "6px", "md": "10px", "lg": "16px", "xl": "24px", "full": "9999px" },
+  "space":  { "1": "4px", "2": "8px", "3": "12px", "4": "16px", "6": "24px", "8": "32px", "12": "48px", "16": "64px" },
+  "shadow": {
+    "sm": "0 1px 2px 0 rgba(10,15,13,0.06)",
+    "md": "0 4px 16px -2px rgba(10,15,13,0.10)",
+    "lg": "0 12px 32px -8px rgba(10,15,13,0.18)",
+    "glow": "0 0 0 1px rgba(17,211,139,0.30), 0 8px 32px -6px rgba(17,211,139,0.35)"
+  },
+  "accessibility": {
+    "standard": "WCAG 2.1 AA",
+    "notes": [
+      "Body text uses theme.text on theme.bg (light 19:1, dark 16:1).",
+      "Link/accent text: use theme.accent (#047857 light / #2EE6A6 dark). #11D38B FAILS as text on white (2.0:1) — fills only.",
+      "On a green fill (accent-solid), label text must be dark (accent-contrast #0A0F0D, 9.9:1) — never white (2.0:1)."
+    ]
+  }
+}
