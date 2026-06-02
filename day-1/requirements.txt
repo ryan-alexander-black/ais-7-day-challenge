@@ -1,0 +1,6 @@
+# Day 1 — Newsletter automation pipeline deps
+requests>=2.31        # Perplexity Sonar research + image hosting
+python-dotenv>=1.0.0  # load .env
+pillow>=10.0          # on-brand chart rendering (real Sora/Inter fonts)
+# Note: preview_email.py uses headless Edge/Chrome (already on most machines) — no Python dep.
+# Hero image generation and email sending are external services you wire up (see README).

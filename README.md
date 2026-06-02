@@ -7,7 +7,7 @@ Seven days, seven builds. One new project each day, shipped publicly as part of 
 ## The days
 | Day | Project | What it is | Status | Live |
 |-----|---------|------------|--------|------|
-| 1 | _tbd_ | — | 🔜 | — |
+| 1 | [Newsletter Automation](day-1/) — *"Signal over Noise"* | Topic → researched, brand-voiced, charted, sent HTML newsletter | ✅ | [example](day-1/examples/signal-over-noise-01.html) |
 | 2 | _tbd_ | — | ⬜ | — |
 | 3 | _tbd_ | — | ⬜ | — |
 | 4 | _tbd_ | — | ⬜ | — |

@@ -1,0 +1,35 @@
+{
+  "newsletter_name": "Signal over Noise",
+  "tagline": "The AI signals worth acting on — and the noise to skip.",
+  "issue_number": 1,
+  "date": "2026-06-02",
+  "topic": "Where to actually start with AI: the 5 highest-ROI moves for 2026",
+  "subject_line": "Signal over Noise 01 — where to actually start with AI",
+  "preview_text": "Skip the moonshot. Five high-ROI places to put AI to work this quarter, and how to tell it's working.",
+  "hero": {
+    "image_prompt": "A clean, abstract editorial illustration of a business workflow as an architecture of interconnected glowing nodes and thin connecting lines, with a single brighter path tracing through the network like a signal finding its route. Emerald green and bright mint accents on a deep near-black charcoal background. Minimal, premium, geometric, generous negative space, no text.",
+    "alt": "An abstract green network of connected nodes on a dark background, with one brighter path tracing through it",
+    "image_path": "assets/hero.png"
+  },
+  "intro": "AI in 2026 stopped being a science experiment. The question in most boardrooms is no longer \"should we try it?\" — it's \"show me the time saved or the money made.\"\n\nThe numbers back that up: corporate spending on AI software is set to **more than triple to roughly $270 billion this year**, and a 2026 benchmark of McKinsey and Gartner data puts the average return on AI automation at **5.8× — every $1 in, $5.80 of value out**.\n\nHere's the trap, though: you don't get that return by sprinkling AI everywhere. You get it by picking a few high-payback spots and measuring them honestly. Below are the five moves delivering the clearest ROI right now — and the one question to ask before each.",
+  "sections": [
+    { "heading": "1. Automate the back-office busywork", "body": "The fastest wins are the unglamorous ones: invoice coding, data entry, scheduling, weekly reports. Labour-cost reduction is the single biggest driver behind that 5.8× automation ROI, and **88% of businesses now run some form of AI automation** — it's mainstream, not experimental.", "takeaway": "If a person does it more than 10 times a week and it follows a pattern, it's a candidate. Start there." },
+    { "heading": "2. Put AI on the first line of customer support", "body": "An AI assistant that answers FAQs, books appointments, and drafts replies — with your team handling anything sensitive — extends your hours without adding headcount. Local service businesses are paying around $500/month for an \"AI receptionist\" purely on the value of captured missed calls.", "takeaway": "Measure response time and inquiries handled before and after. Aim to free up 20–40% of support time for higher-value work — not to replace your best people." },
+    { "heading": "3. Use AI for sales & marketing first drafts", "body": "Drafting emails, ad variations, and content is a high-impact, low-barrier use. AI-native agencies now spin up hundreds of ad variations end-to-end, so you can test more for the same budget. Treat it as a fast first draft your team approves — not a replacement for your brand voice.", "takeaway": "Spend the time you save testing more offers, not making more noise. Track cost-per-lead and conversion, not volume." },
+    { "heading": "4. Turn your data into plain-language answers", "body": "Point AI at the tools you already use and ask in plain English: \"Which customers are most likely to buy again this month?\" or \"Which products had the best margin last quarter?\" Nearly all CEOs in a recent global survey expect AI to deliver measurable returns in 2026 — much of it from faster, clearer decisions.", "takeaway": "Don't chase perfect predictions. Pick one high-value question, answer it fast, and act on it." },
+    { "heading": "5. Redesign one high-value workflow end-to-end", "body": "This is where the biggest returns hide. Instead of dusting AI over everything, pick a single workflow that drives real cost or revenue — quoting, onboarding, claims, intake — and rebuild it with AI at the centre. Analysts are blunt: the highest ROI comes from your most pressing problems, not the latest trend.", "takeaway": "List your top 3–5 workflows by impact. For each ask: if AI removed two manual steps, which would move the needle most?" },
+    { "heading": "Your first 90 days", "body": "Keep it boringly disciplined:\n\n**1.** Pick one or two outcomes, not tools (\"cut admin time 30%\").\n**2.** Map the 3–5 workflows behind them and find the repetitive steps.\n**3.** Run 2–3 low-risk pilots (start with moves 1–3) using off-the-shelf tools that plug into what you already have.\n**4.** Set a baseline — hours, turnaround, error rate — so you can prove it.\n**5.** At 60–90 days: keep what moved the metric, kill what didn't, add one more.\n\nYou don't need a data-science team. You need clarity on where time and money leak today — and the discipline to measure." }
+  ],
+  "charts": [
+    { "id": "spend", "type": "hbar", "title": "AI spending is doubling in 2026", "caption": "Average corporate AI spend as a share of revenue", "unit": "%", "source": "BCG, 2026", "data": [ { "label": "2025", "value": 0.8 }, { "label": "2026 (expected)", "value": 1.7 } ], "image_path": "assets/chart-ai-spend.png" },
+    { "id": "ceo-signals", "type": "hbar", "title": "Why owners are moving now", "caption": "Share of CEOs reporting each in 2026", "unit": "%", "axis_max": 100, "source": "BCG; Fortune, 2026", "data": [ { "label": "More optimistic about AI ROI than a year ago", "value": 80 }, { "label": "Rank accelerating AI a top-3 priority", "value": 65 }, { "label": "Feel more pressure to prove AI returns", "value": 61 } ], "image_path": "assets/chart-why-owners.png" }
+  ],
+  "cta": { "text": "Map my first AI project", "url": "#" },
+  "sources": [
+    { "title": "BCG — As AI Investments Surge, CEOs Take the Lead (2026)", "url": "https://www.bcg.com/publications/2026/as-ai-investments-surge-ceos-take-the-lead" },
+    { "title": "Fortune — The big AI New Year's resolution for businesses in 2026: ROI", "url": "https://fortune.com/2025/12/15/aritficial-intelligence-return-on-investment-aiq/" },
+    { "title": "Orbilon — AI Automation Stats 2026 ($169B market, 88% adoption, 5.8× ROI)", "url": "https://orbilontech.com/ai-automation-stats-2026/" },
+    { "title": "Softices — Which Industries Benefit the Most (ROI) from AI Adoption? (2026)", "url": "https://softices.com/blogs/top-industries-ai-roi" },
+    { "title": "PwC — 2026 AI Business Predictions", "url": "https://www.pwc.com/us/en/tech-effect/ai-analytics/ai-predictions.html" }
+  ]
+}
