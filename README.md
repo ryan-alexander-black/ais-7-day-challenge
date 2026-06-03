@@ -8,7 +8,7 @@ Seven days, seven builds. One new project each day, shipped publicly as part of 
 | Day | Project | What it is | Status | Live |
 |-----|---------|------------|--------|------|
 | 1 | [Newsletter Automation](day-1/) — *"Signal over Noise"* | Topic → researched, brand-voiced, charted, sent HTML newsletter | ✅ | [example](day-1/examples/signal-over-noise-01.html) |
-| 2 | _tbd_ | — | ⬜ | — |
+| 2 | [Firecrawl Scraper](day-2/) | Connect the Firecrawl MCP server → scrape a listings site → clean CSV + JSON | ✅ | [example CSV](day-2/examples/mindrift-apply.csv) |
 | 3 | _tbd_ | — | ⬜ | — |
 | 4 | _tbd_ | — | ⬜ | — |
 | 5 | _tbd_ | — | ⬜ | — |

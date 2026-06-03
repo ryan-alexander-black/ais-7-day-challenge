@@ -3,6 +3,7 @@
 .env.local
 *.pem
 *.key
+.mcp.json          # may hold an MCP server API key — never commit
 
 # Disposable scratch
 .tmp/

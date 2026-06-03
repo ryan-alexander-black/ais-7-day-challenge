@@ -1,0 +1,5 @@
+# Day 2 — Firecrawl scraper
+# The scraping itself runs through the Firecrawl MCP server (not Python) — no SDK needed here.
+# The one helper, tools/json_to_csv.py, is STDLIB-ONLY (json, csv, argparse, pathlib).
+#
+# => Nothing to install. Just run:  python tools/json_to_csv.py <in.json> --out <out.csv>
