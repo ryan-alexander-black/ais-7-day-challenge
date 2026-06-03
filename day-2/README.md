@@ -6,6 +6,8 @@ data — a listings page in, a tidy **CSV + JSON** out.
 > **Real run:** scraped [mindrift.ai/apply](https://mindrift.ai/apply) → **42 live AI-training roles**
 > into [`examples/mindrift-apply.csv`](examples/mindrift-apply.csv) (+ [`.json`](examples/mindrift-apply.json)).
 > The raw schema-driven extract is in [`examples/mindrift-apply-extract.json`](examples/mindrift-apply-extract.json).
+> A ranked/annotated view (roles sorted by fit to my profile) is in
+> [`examples/mindrift-apply-ranked.csv`](examples/mindrift-apply-ranked.csv) — same converter, enriched JSON in.
 
 ## What it is
 A small scraping project: Firecrawl does the fetching/extraction (via MCP, so you drive it in plain
